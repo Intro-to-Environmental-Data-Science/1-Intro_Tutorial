@@ -1,0 +1,28 @@
+For this assignment, you will work your way through an interactive R tutorial. You can use this text window to take notes, or take notes in a separate document, but I recommend taking notes!
+
+To start, type the following into the console below this window:
+
+copy and paste the following in the console tab below
+install.packages("swirl")
+library(swirl)
+install_course_github("seankross","R_Programming")
+swirl()
+
+
+When asked to choose a course, select option 1: "R Programming"
+
+Next, choose lesson "1: Basic Building Blocks""
+
+Complete the lesson.
+
+Once you have completed the lesson, press zero at each menu until you have exited swirl.
+
+Now, copy and paste the last three lines from the lesson by pressing up on your keyboard and then copying the line into this text box.
+
+***last three lines you entered as part of the lesson below here***
+
+
+******
+
+Copy and paste those last three lines into the assignment submission on canvas to get credit.
+
